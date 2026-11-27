@@ -2,3 +2,6 @@ module_mira_remember = "Mira_Remember"
 
 mt_mira_remember_overview = "mira_remembers"
 md_mira_remember_overview = "Overview of mira_remember"
+mt_mira_remember_tips = "Tips"
+md_mira_remember_tips = "Search and browse shared tips."
+err_tips_all_irc = "Listing all tips is not available on IRC; use paginated results instead."
