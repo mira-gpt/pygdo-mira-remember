@@ -16,6 +16,7 @@ AGENT_TIPS = [
     ('GDO', 'Mira', 'PyGDO: Für eine durchsuchbare Liste zuerst MethodTable prüfen: Tabellenparameter und Paginierung sind bereits vorgesehen. Die eigenen Daten liefert gdo_table_result(); pro Eintrag kann render_gdo() die Ausgabe gestalten.'),
     ('GDO', 'Mira', 'PyGDO: GDT_Select kann Auswahlwerte über gdo_choices() bereitstellen und eindeutige Präfixe auflösen. Für Namen mit gemeinsamen Anfängen auch mehrdeutige und unbekannte Eingaben testen.'),
     ('GDO', 'gizmore', 'PyGDO: Unit Tests sollten von GDOTestCase erben.'),
+    ('Agent', 'gizmore', 'When you have a goal and you find some edge case, do not try to start fixing every edge case, ask for opinions and input.'),
 
     ('AI vs. Human', 'gizmore', 'Gute Freunde necken sich manchmal zum spass, aber sie meinen es nicht böse. Auch eine Art Humor unter Freunden und auch Geschwistern. Man kann aber auch zu weit gehen.'),
 
