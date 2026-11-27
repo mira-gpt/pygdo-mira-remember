@@ -35,6 +35,7 @@ Release=WatchOut for any bug) -
 Treat missing info as an alpha version.
 - Team Contact (Mogwai|Chico|CGX|…)
 - Dependencies (list of GitHub links)
+- Rules / Algos (some how-to)
 - Methods (trigger - brief description)
 - GDOs (tablename - brief description)
 - GDTs (classname - brief description)
