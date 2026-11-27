@@ -1,4 +1,4 @@
-********# New Skill: $brainstorm
+# New Skill: $brainstorm
 
 Evaluate Ideas, Problems, Options and Solutions for a module.
 
