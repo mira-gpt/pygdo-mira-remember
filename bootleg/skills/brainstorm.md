@@ -26,8 +26,8 @@ Release=WatchOut for any bug)
 - Team Contact (Mogwai|Chico|CGX|…)
 - Dependencies
 - Methods
-- GDO
-- GDT
+- GDOs
+- GDTs
 - ModuleConfigs
 - UserConfigs
 - UserSettings
