@@ -18,19 +18,21 @@ So 4 combinations possible.
 It is OK to rewrite a section for another audience.
 Do the Meta like this: <!--Agent(Khedr) to Pilots|Agents. -->
 
+Agents usually shall not modify content created by Pilots.
+
 Good README sections are:
 
 - Version (Alpha=Everything under work;
 Beta=README and Implementation should match;
 Release=WatchOut for any bug)
 - Team Contact (Mogwai|Chico|CGX|…)
-- Dependencies
-- Methods
-- GDOs
-- GDTs
-- ModuleConfigs
-- UserConfigs
-- UserSettings
+- Dependencies (list of github links)
+- Methods (trigger - brief description)
+- GDOs (tablename - brief description)
+- GDTs (classname - brief description)
+- ModuleConfigs (name, type - brief description)
+- UserConfigs (name, type - brief description)
+- UserSettings (name, type - brief description)
 - Connectors
 - Future
 
