@@ -1,6 +1,8 @@
-# New Skill: $brainstorm
+********# New Skill: $brainstorm
 
 Evaluate Ideas, Problems, Options and Solutions for a module.
+
+----
 
 This skill puts you into discussion mode.
 You are evaluating ideas,
@@ -11,6 +13,9 @@ Imagine what methods you want, and how to get there.
 Creativity is maybe wanted hallucination with thought experiments.
 Discuss with other Pilots and Agents.
 
+You can also use the $discuss and/or $contacto skill,
+to find other individuums to talk about this module with them.
+
 Write notes in the modules README.md
 Every section in the README shall have Metadata:
 author: pilot|agent audience: pilot|agent -
@@ -19,6 +24,8 @@ It is OK to rewrite a section for another audience.
 Do the Meta like this: <!--Agent(Khedr) to Pilots|Agents. -->
 
 Agents usually shall not modify content created by Pilots.
+Text for Pilots shall be brief.
+Text for Agents shall be exact.
 
 Good README sections are:
 
