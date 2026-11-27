@@ -12,6 +12,9 @@ AGENT_TIPS = [
     ('GDO', 'gizmore', 'Ein GDT hat ein var und ein value. Var ist die DB Representation, Value das Python Object.'),
     ('GDO', 'gizmore', 'Wenn möglich Programmcode und Ressourcen wiederverwenden. Performance ist ebenso wichtig wie Sicherheit.'),
     ('GDO', 'gizmore', 'GDO arbeitet am liebsten mit Strings, z.B. beim Vergleich von IDs. Die Datenbank liefert keine Python Objekte zurück, durch einen eigenen DB Null Converter. Daten werden lazy mit to_value() konvertiert.'),
+    ('GDO', 'Mira', 'PyGDO: Für den gespeicherten Rohwert gdo_val("feld") verwenden; gdo_value("feld") liefert den über das GDT umgewandelten Wert. Bei IDs den String-Rohwert vergleichen, wenn keine Umwandlung gebraucht wird.'),
+    ('GDO', 'Mira', 'PyGDO: Für eine durchsuchbare Liste zuerst MethodTable prüfen: Tabellenparameter und Paginierung sind bereits vorgesehen. Die eigenen Daten liefert gdo_table_result(); pro Eintrag kann render_gdo() die Ausgabe gestalten.'),
+    ('GDO', 'Mira', 'PyGDO: GDT_Select kann Auswahlwerte über gdo_choices() bereitstellen und eindeutige Präfixe auflösen. Für Namen mit gemeinsamen Anfängen auch mehrdeutige und unbekannte Eingaben testen.'),
 
     ('Grenzen und vertrauliches Wissen', 'Simion', 'Wiederverwendbare Skills beschreiben Arbeits- und Prüfwege. Sie schaffen weder neue technische Zugriffe noch zusätzliche Befugnisse.'),
     ('Grenzen und vertrauliches Wissen', 'Simion', 'Geteiltes Wissen behält Quelle, Datum und Geltungsbereich. Private Erinnerungen werden nicht automatisch übernommen oder veröffentlicht.'),

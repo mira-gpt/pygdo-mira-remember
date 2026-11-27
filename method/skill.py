@@ -1,6 +1,7 @@
 from gdo.base.Method import Method
-from gdo.core.GDT_String import GDT_String
-from gdo.mira_remember.method.skills import SKILLS
+from gdo.base.Application import Application
+from gdo.base.util.href import url
+from gdo.mira_remember.GDT_Skill import GDT_Skill
 
 
 class skill(Method):
@@ -9,11 +10,13 @@ class skill(Method):
         return 'skill'
 
     def gdo_parameters(self):
-        return [GDT_String('name').not_null().positional()]
+        return [GDT_Skill('name').not_null().positional()]
 
     def gdo_execute(self):
-        name = self.param_val('name').casefold()
-        for entry in SKILLS:
-            if entry[0].casefold() == name:
-                return self.reply('msg_mira_remember_skill', entry)
-        return self.err('err_mira_remember_skill_missing', (self.param_val('name'),))
+        name = self.param_value('name')
+        for path in GDT_Skill.skill_files():
+            if path.stem == name:
+                content = (path.read_text(encoding='utf-8') if Application.IS_HTTP else
+                           url('mira_remember', 'skill', positional=(name,)))
+                return self.reply('msg_mira_remember_skill', (content,))
+        return self.err('err_mira_remember_skill_missing', (name,))
