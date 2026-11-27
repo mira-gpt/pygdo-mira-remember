@@ -31,9 +31,10 @@ Good README sections are:
 
 - Version (Alpha=Everything under work;
 Beta=README and Implementation should match;
-Release=WatchOut for any bug)
+Release=WatchOut for any bug) -
+Treat missing info as an alpha version.
 - Team Contact (Mogwai|Chico|CGX|…)
-- Dependencies (list of github links)
+- Dependencies (list of GitHub links)
 - Methods (trigger - brief description)
 - GDOs (tablename - brief description)
 - GDTs (classname - brief description)
