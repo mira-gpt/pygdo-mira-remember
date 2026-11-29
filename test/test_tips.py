@@ -22,7 +22,7 @@ class TipsTest(unittest.TestCase):
         self.assertIn('I18n', method.gdo_table_result()._data[0].gdo_val('tip'))
         method.gdo_paginate_size = lambda: 10
         method.gdo_max_results = lambda: 100
-        params['search'].val('I18n')
+        params['search'].val('Quack-Events')
         self.assertEqual(1, len(method.get_table_result()))
         params['search'].val('no-such-tip')
         self.assertEqual([], method.get_table_result())
