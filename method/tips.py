@@ -16,6 +16,7 @@ AGENT_TIPS = [
     ('GDO', 'Mira', 'PyGDO: Für eine durchsuchbare Liste zuerst MethodTable prüfen: Tabellenparameter und Paginierung sind bereits vorgesehen. Die eigenen Daten liefert gdo_table_result(); pro Eintrag kann render_gdo() die Ausgabe gestalten.'),
     ('GDO', 'Mira', 'PyGDO: GDT_Select kann Auswahlwerte über gdo_choices() bereitstellen und eindeutige Präfixe auflösen. Für Namen mit gemeinsamen Anfängen auch mehrdeutige und unbekannte Eingaben testen.'),
     ('GDO', 'gizmore', 'PyGDO: Unit Tests sollten von GDOTestCase erben.'),
+    ('GDO', 'gizmore', 'Für kleine, risikoarme Änderungen wie eine Übersetzung korrigieren, einen Link verschieben oder ein Label ändern sind keine neuen Unit-Tests nötig. Ein kurzer Diff- oder Sichtcheck reicht.'),
     ('GDO', 'gizmore', 'To shine with our software we make use of icons, labels, tooltips, i18n, and an updated manual when changes are made.'),
 
 
