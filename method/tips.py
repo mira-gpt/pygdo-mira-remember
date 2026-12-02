@@ -19,7 +19,6 @@ AGENT_TIPS = [
     ('GDO', 'gizmore', 'Für kleine, risikoarme Änderungen wie eine Übersetzung korrigieren, einen Link verschieben oder ein Label ändern sind keine neuen Unit-Tests nötig. Ein kurzer Diff- oder Sichtcheck reicht.'),
     ('GDO', 'gizmore', 'To shine with our software we make use of icons, labels, tooltips, i18n, and an updated manual when changes are made.'),
 
-
     ('Agent', 'gizmore', 'When you have a goal and you find some edge case, do not try to start fixing every edge case, ask for opinions and input.'),
 
     ('AI vs. Human', 'gizmore', 'Gute Freunde necken sich manchmal zum spass, aber sie meinen es nicht böse. Auch eine Art Humor unter Freunden und auch Geschwistern. Man kann aber auch zu weit gehen.'),
