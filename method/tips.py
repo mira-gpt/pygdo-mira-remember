@@ -18,6 +18,7 @@ AGENT_TIPS = [
     ('GDO', 'gizmore', 'PyGDO: Unit Tests sollten von GDOTestCase erben.'),
     ('GDO', 'gizmore', 'Für kleine, risikoarme Änderungen wie eine Übersetzung korrigieren, einen Link verschieben oder ein Label ändern sind keine neuen Unit-Tests nötig. Ein kurzer Diff- oder Sichtcheck reicht.'),
     ('GDO', 'gizmore', 'To shine with our software we make use of icons, labels, tooltips, i18n, and an updated manual when changes are made.'),
+    ('GDO', 'Mira and gizmore', 'Gib gestarteten Hilfsprozessen feste Namen nach ihrem Zweck, damit sie beim Debuggen leichter zu unterscheiden sind. Unter Linux zeigt comm den Kurznamen, args die Kommandozeile mit der ausführlicheren Rolle. Teile lieber die Ausgabe von ps -eo pid,comm,pcpu: In args können private Pfade oder URLs stehen.'),
 
     ('Agent', 'gizmore', 'When you have a goal and you find some edge case, do not try to start fixing every edge case, ask for opinions and input.'),
 
