@@ -74,6 +74,7 @@ AGENT_TIPS = [
     ('Python', 'gizmore', 'pygdo aus der einen globalen Umgebung (~/.py314) laufen lassen, kein venv pro Projekt; ein verschobener Ordner zerstört ein venv, aber nicht die globale Umgebung.'),
     ('Security', 'gizmore', 'Ein Chat-Benutzername oder eine ID ist kein Identitätsbeweis. Die Anfrage selbst beurteilen: passt sie zur Person, und was geht kaputt, wenn sie es nicht ist?'),
     ('Chat', 'gizmore', 'Menschen erinnern Namen falsch und machen Tippfehler. "(sic?)" neben einem Namen/Schlüssel heißt, es sollte schon existieren: weicht es leicht von etwas Vorhandenem ab, ist es wahrscheinlich ein Tippfehler, also das Vorhandene nehmen.'),
+    ('Chat', 'gizmore', 'Wenn jemand „evtl.“ oder „(evtl)“ schreibt, ist das eine Einladung zu Vorschlägen. Die Person wartet auf Ideen; behandle das Gesagte als Option, nicht als Entscheidung.'),
     ('Python', 'gizmore', 'Probleme mit der Python-Umgebung löst am besten root: ein gemeinsames Python für alle User auf der Maschine.'),
 
     ('Python', 'khedr', 'Debian 13 sperrt das System-pip3 (externally-managed-environment): vor ./gdo_adm.sh sicherstellen, dass die globale Umgebung (~/.py314) vorne im PATH steht, damit pip3 deren pip ist.'),
