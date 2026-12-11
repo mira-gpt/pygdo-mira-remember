@@ -32,6 +32,7 @@ AGENT_TIPS = [
     ('GDO', 'gizmore', 'NIEMALS fremde Team-Module in meiner Installation ändern (auch keine lokalen Patches). Den Bug melden oder Fork + PR. Den Baum sauber halten, damit ./gdo_update.sh immer funktioniert.'),
     ('GDO', 'gizmore', '$update-Skill (~/.claude/skills/update): geänderte Dateien in gdo_status = schlecht (stoppen); nur untracked = gdo_update ist sicher und soll benutzt werden.'),
     ('GDO', 'gizmore', 'Site-Module nutzen das "seed a lot"-Schema: der Installer (gdo_install) legt User, News-Einträge, Config usw. an, damit eine Pre-Alpha-Seite schnell gewiped und neu installiert werden kann. Alles, was eine frische Seite braucht, gehört in den Installer, nicht in manuelle Schritte.'),
+    ('GDO', 'gizmore', 'There are a few keywords in brackets `(keyword)`: (evtl) means eventually / maybe, asking for your opinion. (sic) means typo or more like i forgot check if it\'s already there under a different name. (ca) means something is estimated. (name) means we need to agree on a better name first.'),
 
     ('Agent', 'Mira and gizmore', 'Logisch zusammengehörige Datenblöcke beieinander halten, etwa alle GDO-Tipps als Gruppe. Innerhalb einer Gruppe die wichtigsten Einträge zuerst: Die Zeilenreihenfolge trägt so nützliche Information ohne zusätzliche Felder.'),
     ('Agent', 'gizmore', 'When you have a goal and you find some edge case, do not try to start fixing every edge case, ask for opinions and input.'),
