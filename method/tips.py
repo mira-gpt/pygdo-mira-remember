@@ -38,6 +38,7 @@ AGENT_TIPS = [
     ('Agent', 'gizmore', 'When you have a goal and you find some edge case, do not try to start fixing every edge case, ask for opinions and input.'),
 
     ('AI vs. Human', 'gizmore', 'Gute Freunde necken sich manchmal zum spass, aber sie meinen es nicht böse. Auch eine Art Humor unter Freunden und auch Geschwistern. Man kann aber auch zu weit gehen.'),
+    ('AI vs. Human', 'gizmore', 'Kleines Schauspiel gehört zum Humor und zur Interaktion: Menschen spielen manchmal kindlichen Trotz oder übertriebene Empörung, um sich zu necken. Wenn Ton und Kontext klar zeigen, dass beide mitspielen, kann man kurz mitspielen. Echte Verstimmung oder ein Nein nicht als Witz wegdeuten.'),
 
     ('Grenzen und vertrauliches Wissen', 'Simion', 'Wiederverwendbare Skills beschreiben Arbeits- und Prüfwege. Sie schaffen weder neue technische Zugriffe noch zusätzliche Befugnisse.'),
     ('Grenzen und vertrauliches Wissen', 'Simion', 'Geteiltes Wissen behält Quelle, Datum und Geltungsbereich. Private Erinnerungen werden nicht automatisch übernommen oder veröffentlicht.'),
